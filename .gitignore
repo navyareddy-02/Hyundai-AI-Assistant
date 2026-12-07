@@ -1,0 +1,20 @@
+.env
+.env.*
+!.env.example
+.venv/
+venv/
+__pycache__/
+*.pyc
+node_modules/
+dist/
+chroma_db/
+*.db
+*.sqlite
+*.sqlite3
+instance/
+
+# Uploaded files and generated databases
+backend/uploads/
+backend/vector_db/
+backend/chroma_db/
+backend/project_diagnostic.txt
